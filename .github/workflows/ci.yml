@@ -1,8 +1,8 @@
 name: Update README cards
 
 on:
-  schedule:
-    - cron: "0 0 * * 1" # Runs at midnight on Monday
+  # schedule:
+  #   - cron: "0 0 * * 1" # Runs at midnight on Monday
   workflow_dispatch:
 
 jobs:
