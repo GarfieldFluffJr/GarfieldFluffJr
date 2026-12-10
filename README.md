@@ -90,10 +90,9 @@ You can reach me via:
 <!-- ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white) -->
 
 ### 🚀 Quick Stats
-
-<a href="https://github.com/GarfieldFluffJr/">
+<!-- <a href="https://github.com/GarfieldFluffJr/">
       <img height=190 src="profile/top-langs.svg" />
-</a>
+</a> -->
 <a href="https://github.com/GarfieldFluffJr/">
       <img height=190 src="profile/stats.svg" />
 </a>
