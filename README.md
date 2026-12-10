@@ -20,7 +20,7 @@ You can reach me via:
 
 ### My Experience
 
-- Software Engineer Intern [@Rilla](https://rilla.com) [Fall 2026]
+- Software Engineer Intern <a href="https://rilla.com">@Rilla</a> [Fall 2026]
 - AI Data Annotator [@Mercor](https://www.mercor.com/) [Summer 2026]
 - Software Engineer Intern [@Gale \(YC W25\)](https://galevisa.com/) [Winter 2026]
 - Software Engineer Intern [@Levanta Labs](https://www.levantalabs.com/) [Summer 2025]
