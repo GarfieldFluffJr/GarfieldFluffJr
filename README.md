@@ -18,14 +18,21 @@ You can reach me via:
 
 <!-- I'm an **Undergraduate Student 🎓 [@ The University of Waterloo](https://uwaterloo.ca/)** majoring in Software Engineering. I love building things in my free time and learning new technologies, while pursuing my swimming career at the national level. -->
 
+### My Experience
+
+- Software Engineer Intern [@Rilla](https://rilla.com) [Fall 2026]
+- AI Data Annotator [@Mercor](https://www.mercor.com/) [Summer 2026]
+- Software Engineer Intern [@Gale \(YC W25\)](https://galevisa.com/) [Winter 2026]
+- Software Engineer Intern [@Levanta Labs](https://www.levantalabs.com/) [Summer 2025]
+
 ### About Me <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="30px">
 
 - 🥇 I am a **2024 Paris Olympic Trials and Canadian USPORTS Qualifier**
   - I bench 225 <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHNvbGowZHl6bXV2dHRpaGQzMWVsbnRscjR5dnlmeGxibGEzaG9jYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vPzbDN4rBxuvtpSpzF/giphy.gif" width="15">
 - <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> I enjoy working on
   - 💻 Full-stack Applications
-  - 🎨 UI/UX and 3D Graphic Design
-  - 🤖 ML/AI
+  - 🤖 AI/ML
+  - ⚙️ Systems Programming
   - 🛠️ Infrastructure
     <!-- - ⚙ Firmware Projects -->
     <!-- - 🧬 I have interests in technological applications in healthcare -->
@@ -89,17 +96,17 @@ You can reach me via:
 <!-- ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) -->
 <!-- ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white) -->
 
-### 🚀 Quick Stats
+<!-- ### 🚀 Quick Stats -->
 <!-- <a href="https://github.com/GarfieldFluffJr/">
       <img height=190 src="profile/top-langs.svg" />
 </a> -->
-<a href="https://github.com/GarfieldFluffJr/">
+<!-- <a href="https://github.com/GarfieldFluffJr/">
       <img height=190 src="profile/stats.svg" />
-</a>
+</a> -->
 <!-- <br>
 <a href="https://github.com/GarfieldFluffJr/">
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=GarfieldFluffJr&theme=react&background=20232a&ring=D91E69&fire=D91E69&currStreakLabel=D91E69&sideLabels=D91E69&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff&hide_border=true" />
 </a> -->
 
-<hr>
+<!-- <hr> -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=75&section=footer" style="width: 100%;"/>
