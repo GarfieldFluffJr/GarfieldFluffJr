@@ -1,6 +1,7 @@
 <h1>Louie Yin <img width="30px" height="30px" src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430"></h1>
 
-![Profile Views](https://komarev.com/ghpvc/?username=GarfieldFluffJr&color=blue&style=flat) [![Portfolio](https://img.shields.io/badge/Portfolio-louiefatooey.space-f1e5ff?style=flat)](https://louiefatooey.space)
+![Profile Views](https://komarev.com/ghpvc/?username=GarfieldFluffJr&color=blue&style=flat) 
+<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-louiefatooey.space-f1e5ff?style=flat)](https://louiefatooey.space) -->
 
 Hello, I'm Louie! Thanks for visiting my profile :)
 <br>
@@ -15,6 +16,7 @@ You can reach me via:
 - LinkedIn: [https://www.linkedin.com/in/louieyin](https://www.linkedin.com/in/louieyin)
 - X: [@louiefatooey](https://x.com/louiefatooey)
 - Gmail: [louieyin6@gmail.com](mailto:louieyin6@gmail.com)
+- Website: [www.louiefatooey.space](https://louiefatooey.space)
 
 <!-- I'm an **Undergraduate Student 🎓 [@ The University of Waterloo](https://uwaterloo.ca/)** majoring in Software Engineering. I love building things in my free time and learning new technologies, while pursuing my swimming career at the national level. -->
 
